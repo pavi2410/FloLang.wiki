@@ -25,3 +25,15 @@ f = factorial(x)
 
 print("{x}! = {f}")
 ```
+
+Let's try lambda -
+
+```
+def myfunc(n) {
+  return lambda a => a * n
+}
+
+mydoubler = myfunc(2)
+
+print(mydoubler(11))
+```
